@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # Hugging Face API Proxy
 
 This repository contains a simple example of a web application that uses a Flask server as a proxy for making API calls to Hugging Face. The user interface consists of a single `index.html` page that allows users to input text and receive generated text from Hugging Face's GPT-3 model.
